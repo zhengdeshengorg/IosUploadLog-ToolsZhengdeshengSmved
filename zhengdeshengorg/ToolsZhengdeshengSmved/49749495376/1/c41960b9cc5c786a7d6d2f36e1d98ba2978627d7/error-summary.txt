@@ -1,0 +1,1 @@
+签名预检失败（1 项）：Apple Distribution 分发证书所属团队与账号 Team ID 不匹配 | 待核对：com.prints.invoice.wave 无法匹配分发证书与描述文件 | 待核对：主应用 ToolsZhengdeshengSmved (com.prints.invoice.wave) 暂无可用描述文件，能力未核实：App Groups（group.com.sheng.de）、Keychain Sharing | 签名明细：主应用 ToolsZhengdeshengSmved (com.prints.invoice.wave) App ID 已注册，未取得可用描述文件。工程要求：App Groups（group.com.sheng.de）、Keychain Sharing 
